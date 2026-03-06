@@ -1,0 +1,6 @@
+# Request a mission to run at runtime (no restart). Behavior node queues and runs it.
+string mission_type   # square | takeoff | move_local
+string params         # optional JSON: {"altitude_m":2,"square_size_m":3,"hold_s":2,"move_x":5,"move_y":0}
+---
+bool accepted
+string message

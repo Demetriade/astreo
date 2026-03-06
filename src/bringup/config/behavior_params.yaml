@@ -1,0 +1,10 @@
+# Default behavior node parameters
+behavior_node:
+  ros__parameters:
+    mission: "square"
+    altitude_m: 2.0
+    square_size_m: 3.0
+    hold_s: 2.0
+    move_x: 5.0
+    move_y: 0.0
+    start_delay_s: 2.0

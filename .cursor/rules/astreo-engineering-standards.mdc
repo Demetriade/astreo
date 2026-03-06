@@ -1,0 +1,16 @@
+---
+description: Astreo engineering and code quality standards
+alwaysApply: true
+---
+
+# Astreo Engineering Standards
+
+- Write clean, maintainable code with clear module boundaries (interfaces, control, behavior, bringup).
+- Keep functions focused and not overly long.
+- Prefer interfaces and adapters for replaceable implementations (especially FC communication: FlightControllerAdapter, MavrosAdapter).
+- Do not over-engineer; use the simplest architecture that meets current needs.
+- Use the astreo devcontainer for a consistent ROS 2 Jazzy environment when developing on macOS.
+- Include linting and unit tests for meaningful changes (pytest in control/behavior, colcon test).
+- Type Python code: annotate function parameters and return types; avoid untyped public APIs.
+- Avoid `Any` unless strictly necessary for third-party boundaries; prefer concrete types, `Protocol`, or generics.
+- Add comments only when they preserve important context (safety, constraints, deprecation, non-obvious decisions).

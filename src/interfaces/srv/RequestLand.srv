@@ -1,0 +1,4 @@
+# Phase 1 contract: request vehicle to land and disarm.
+---
+bool success
+string message

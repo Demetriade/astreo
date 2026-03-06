@@ -1,0 +1,7 @@
+# Default control node parameters (SITL + MAVROS)
+control_node:
+  ros__parameters:
+    setpoint_rate_hz: 20.0
+    prestream_s: 1.2
+    post_land_delay_s: 2.0  # pause after land before next mission (reduces erratic path on re-arm)
+    mavros_prefix: "mavros"

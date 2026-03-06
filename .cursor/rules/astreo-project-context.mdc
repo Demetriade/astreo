@@ -1,0 +1,14 @@
+---
+description: Astreo mission context and architecture intent
+alwaysApply: true
+---
+
+# Astreo Project Context
+
+- Astreo is a PoC for autonomous AI-native drone missions from natural language intents, built on ROS 2.
+- Keep solutions practical and incremental: start simple, then scale capabilities.
+- Platform: Raspberry Pi 5 onboard + Pixhawk/PX4; FC bridge is MAVROS (Phase 1), designed to be swappable.
+- Development: use the astreo devcontainer (px4io/px4-dev + ROS 2 Jazzy + MAVROS) when working on macOS.
+- Internet/cloud support is optional; core autonomy must continue when offline.
+- Keep architecture modular for future component swaps (sensors, FC bridge), but avoid unnecessary complexity.
+- Prefer a PX4-first hybrid control model: mission/navigation/safety in PX4, high-level supervision in ROS 2 nodes (behavior, control).
